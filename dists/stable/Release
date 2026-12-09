@@ -1,0 +1,29 @@
+Origin: Tom Secrets Manager
+Label: Tom Secrets Manager
+Suite: stable
+Codename: stable
+Date: Wed, 09 Dec 2026 01:19:49 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Tom Secrets Manager (stable; in development)
+MD5Sum:
+ 2e0e6316a96bf1519c25be2373a2ee53 2340 main/binary-amd64/Packages
+ c818524960b3bc66c071831dc4c6d821 1122 main/binary-amd64/Packages.gz
+ c93afa4755b13b55a39f8bec3cf7c1fb 165 main/binary-amd64/Release
+ 953f80955673b5881c951962f71a05ef 2312 main/binary-arm64/Packages
+ 5ff30106d5f3191b3d63921f6297d481 1107 main/binary-arm64/Packages.gz
+ 4001d92b12ee4403d7e7534a5c2fe431 165 main/binary-arm64/Release
+SHA1:
+ 5e1b7268dd38f95472d71c916e76260d5858a417 2340 main/binary-amd64/Packages
+ addceecfe282dc6820a3afc382b162588e88e338 1122 main/binary-amd64/Packages.gz
+ 51e492e61d2313e6e960dd5ef773e78a8e2f3548 165 main/binary-amd64/Release
+ 4370acd27bec0113640ac268f8d48ff465b58eb1 2312 main/binary-arm64/Packages
+ d65566da4a854210c6eccd75e20641a48482332a 1107 main/binary-arm64/Packages.gz
+ 7c4617c778cf555b391e3b9055e0537131e2cbc4 165 main/binary-arm64/Release
+SHA256:
+ 3d6bb1777fa65df6ac75f20a9e6d86dbe3c05f3802e0e2a5a34fba3c47e08a90 2340 main/binary-amd64/Packages
+ ec17776b7d892a1c73c75e20d09d827f93e120675b5e06722086c7d980ce39df 1122 main/binary-amd64/Packages.gz
+ 8d1c76fd2808bd214c6748b74397d8a5247710cb2d4832b0b3489f922fc423de 165 main/binary-amd64/Release
+ c42a1ab7666b3cc583bf2ea0402b34b601bf415577caae9bc539bfb9cb1e1c3f 2312 main/binary-arm64/Packages
+ 1ec7c62b30c2050107cdab4eaba1cbb75de0f565e81e8e6f0d4e1663f68c5f4a 1107 main/binary-arm64/Packages.gz
+ 892e3f1c19d0a97935a122363b14052aa942badf3b9931fc4b578fa6ca6c1f02 165 main/binary-arm64/Release

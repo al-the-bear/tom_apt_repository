@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Tom Secrets Manager
+Label: Tom Secrets Manager
+Suite: testing
+Codename: testing
+Date: Wed, 09 Dec 2026 01:19:50 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Tom Secrets Manager (testing; in development)
+MD5Sum:
+ 2e0e6316a96bf1519c25be2373a2ee53 2340 main/binary-amd64/Packages
+ c818524960b3bc66c071831dc4c6d821 1122 main/binary-amd64/Packages.gz
+ 3f4c75e1a9a01c05525b15b264cfaa11 167 main/binary-amd64/Release
+ d3131e313d9e47bbdea501e07e5eb4c9 2312 main/binary-arm64/Packages
+ 911f94d524ec821a2b271971fc80983b 1111 main/binary-arm64/Packages.gz
+ d6d9aa952d717ba8ac18d58fd118e404 167 main/binary-arm64/Release
+SHA1:
+ 5e1b7268dd38f95472d71c916e76260d5858a417 2340 main/binary-amd64/Packages
+ addceecfe282dc6820a3afc382b162588e88e338 1122 main/binary-amd64/Packages.gz
+ 6f4fbbcf47393446f44b49908fc6bdd2ab977823 167 main/binary-amd64/Release
+ 1e1a1204f9b78df9e0955907c0f3d49207ecd2fa 2312 main/binary-arm64/Packages
+ a96e16f72caccd7a958daf6a70ec354532a8da67 1111 main/binary-arm64/Packages.gz
+ 2a57103105d0d798ddd2959455379821953c0066 167 main/binary-arm64/Release
+SHA256:
+ 3d6bb1777fa65df6ac75f20a9e6d86dbe3c05f3802e0e2a5a34fba3c47e08a90 2340 main/binary-amd64/Packages
+ ec17776b7d892a1c73c75e20d09d827f93e120675b5e06722086c7d980ce39df 1122 main/binary-amd64/Packages.gz
+ 9d107ac31e07a42bc6f6779a9c069bef7b76449d1e27ffe533a5b5350979cb84 167 main/binary-amd64/Release
+ f0e1d5f845454daabf24137e7c3aaf05416c81adb215241775f10f09edee548f 2312 main/binary-arm64/Packages
+ 4a3fd1045c4eb6d0bc6e956a9ae13ee2635dfb1e62e35b71e62050a8e3a08d6a 1111 main/binary-arm64/Packages.gz
+ d11295454b2a08d7262164c9ecfde92eecd87b5e886499da6b8c8fb0af1c5613 167 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEETS6tlzlz+1zFwxnRK0/Efsktxe0FAmsYrLYACgkQK0/Efskt
+xe1qNw/+JlJMNZf2YSSGgunfbZYSI0DedYi3hPK+Tftmu1qWe9vO0sLyR3+0aBeE
+snueWrrwXcN0PHOV2kPhk0W+dxtFwWPoSaON3g4DM9J+Xoqr7EDKVWmCEECaMa1O
+imX5ERXIx5p5+nGGw+i/Zw9uhWUfZp9kL62X1pN+4ubnty6GJohamj8NJnzY3sT9
+qudGR3i+MnpMY/LsW/rmW61lCSNkT8KP5PNjC2Kch2+OxKn9YLlwfcomX2ohTjOh
+7iT2O6yOMmJ5TyMf5FT1XhxgSMJXFTKfBc1UIF8+4J8Gnd1+AeQD8LoACIkDnC1L
+3uiC0MxCUZbUwQWUZAaNkwCXyMh76vEMM/0GkrO4HenkgJoPV5vFtJ46fhNwCMrv
+S195gvwA3m6xQnPkc019U9jrxzelCfRgwmDYGPlAFySFXC9B1ZuNocvZrqELLHvi
+lnFPY2LeBTpuIV6/57etAAX69lrm5+Nm2KnFXFzbe9lKzI7jPtEJdnKIFJ0oMuf2
+CGbDmT8e8KccLNfuceh2EynMcc8r8FQ0iE9vb4zV3fwMZ6q8q3ougHSuJNSw2LPr
+oMyeqJ4r17fPkoHj8b8owuKSnxyFjE7Ucd2pN5TvWsGCnc/fhKKZok9OFULLtsSG
+GMynoKb2LJjpMLvweJbqhUtVsq5Mtt7Am1i0/qgF8J9/GyS5aGA=
+=E0oB
+-----END PGP SIGNATURE-----

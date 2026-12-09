@@ -1,0 +1,6 @@
+Archive: stable
+Component: main
+Origin: Tom Secrets Manager
+Label: Tom Secrets Manager
+Architecture: arm64
+Description: Tom Secrets Manager (stable; in development)
