@@ -1,0 +1,46 @@
+Package: tom-secrets-manager
+Version: 0.1.74-1
+Architecture: arm64
+Maintainer: Peter Kyaw <tsm@kyaw.de>
+Installed-Size: 44133
+Depends: libatk1.0-0t64 (>= 2.7.91), libayatana-appindicator3-1 (>= 0.2.96), libayatana-ido3-0.4-0 (>= 0.1.0), libayatana-indicator3-7 (>= 0.6.0), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdbusmenu-glib4 (>= 0.4.2), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.79.0), libgtk-3-0t64 (>= 3.21.4), libharfbuzz0b (>= 0.6.0), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libstdc++6 (>= 11), zlib1g (>= 1:1.1.4), libx11-6, libxtst6, tom-secrets-service (= 0.1.74-1)
+Homepage: https://enterprise-flutter.dev/
+Priority: optional
+Section: utils
+Filename: pool/main/t/tom-secrets-manager/tom-secrets-manager_0.1.74-1_arm64.deb
+Size: 12911320
+SHA256: 3545809a169d2ceb82f2761acb04fa5575d00afc1a0e5d0d091e7a838afbd91b
+SHA1: c07535211a71f84a2f982fddc5f6f3e8e3311a5e
+MD5sum: 532637832de5aeffe5cca7d81a67fe4c
+Description: password manager and secrets service on KDBX vaults
+ Tom Secrets Manager keeps passwords and system secrets (API keys,
+ tokens, SSH keys, certificates) in KDBX vaults on the disk or in
+ private GitHub repositories, shared across machines and people.
+ This package is the desktop app; the service and the command line
+ tsm come with tom-secrets-service.
+ .
+ In development: a test release.
+
+Package: tom-secrets-service
+Version: 0.1.74-1
+Architecture: arm64
+Maintainer: Peter Kyaw <tsm@kyaw.de>
+Installed-Size: 31707
+Depends: libc6 (>= 2.34)
+Recommends: gnome-keyring | kwalletmanager
+Homepage: https://enterprise-flutter.dev/
+Priority: optional
+Section: admin
+Filename: pool/main/t/tom-secrets-service/tom-secrets-service_0.1.74-1_arm64.deb
+Size: 9538480
+SHA256: 49bf390fa18d1d0fce93cea9b85b91eadb13f543aec885ee838c49168eb22aab
+SHA1: b58ada695ae677fb7681001073866f24febe02e1
+MD5sum: 20fcf894145f5326010bc2f708ff5c23
+Description: secrets service and command line for KDBX vaults
+ The Tom Secrets Manager service holds the unlocked vaults and answers
+ local programs; tsm starts and unlocks it, reads secrets for
+ scripts, and is git's and Docker's credential helper. Without the
+ desktop app it serves a headless machine.
+ .
+ In development: a test release.
+

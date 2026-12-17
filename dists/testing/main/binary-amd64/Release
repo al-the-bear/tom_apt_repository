@@ -1,0 +1,6 @@
+Archive: testing
+Component: main
+Origin: Tom Secrets Manager
+Label: Tom Secrets Manager
+Architecture: amd64
+Description: Tom Secrets Manager (testing; in development)

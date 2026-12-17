@@ -1,0 +1,18 @@
+Origin: Tom Secrets Manager
+Label: Tom Secrets Manager
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Description: Tom Secrets Manager (stable; in development)
+SignWith: 4D2EAD973973FB5CC5C319D12B4FC47EC92DC5ED
+
+Origin: Tom Secrets Manager
+Label: Tom Secrets Manager
+Suite: testing
+Codename: testing
+Architectures: amd64 arm64
+Components: main
+Description: Tom Secrets Manager (testing; in development)
+SignWith: 4D2EAD973973FB5CC5C319D12B4FC47EC92DC5ED
+
